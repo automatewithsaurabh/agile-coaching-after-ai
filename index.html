@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agile Coaching After AI</title>
+<meta name="description" content="A Shodh research brief for Agility Consulting International on how AI is reshaping the Agile transformation services market through 2028.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap">
+<style>
+:root{
+  --bg:#E9EBEE;
+  --panel:#F7F8F9;
+  --panel-2:#FDFDFD;
+  --ink:#1A1D21;
+  --ink-soft:#5A636B;
+  --ink-faint:#8B939B;
+  --rule:#CBD0D5;
+  --rule-soft:#DDE1E5;
+  --accent:#0E6F6A;
+  --accent-deep:#0A4F4B;
+  --accent-soft:#DCEBE9;
+  --gold:#8A5F1E;
+  --flag:#AE3A26;
+  --shadow:0 1px 2px rgba(20,25,30,.06),0 8px 30px rgba(20,25,30,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#131619;
+    --panel:#1B1F23;
+    --panel-2:#20252A;
+    --ink:#E4E7E9;
+    --ink-soft:#9AA3AB;
+    --ink-faint:#6C757D;
+    --rule:#2E353B;
+    --rule-soft:#262C31;
+    --accent:#45B4AB;
+    --accent-deep:#8FD6CF;
+    --accent-soft:#14302E;
+    --gold:#CB9E58;
+    --flag:#DB6450;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 34px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#131619;
+  --panel:#1B1F23;
+  --panel-2:#20252A;
+  --ink:#E4E7E9;
+  --ink-soft:#9AA3AB;
+  --ink-faint:#6C757D;
+  --rule:#2E353B;
+  --rule-soft:#262C31;
+  --accent:#45B4AB;
+  --accent-deep:#8FD6CF;
+  --accent-soft:#14302E;
+  --gold:#CB9E58;
+  --flag:#DB6450;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 34px rgba(0,0,0,.35);
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"IBM Plex Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  font-size:16.5px;
+  line-height:1.62;
+  margin:0;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+h1,h2,h3,h4{font-family:"Newsreader",Georgia,"Times New Roman",serif;font-weight:600;text-wrap:balance;line-height:1.15}
+
+.progress{position:fixed;top:0;left:0;height:2px;background:var(--accent);width:0;z-index:50;transition:width .12s linear}
+
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,56px)}
+.rule-top{border-top:1px solid var(--rule)}
+
+.masthead{padding:clamp(40px,7vw,88px) 0 clamp(28px,4vw,44px)}
+.eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 18px}
+.masthead h1{font-size:clamp(2.4rem,5.6vw,3.9rem);margin:0 0 22px;letter-spacing:-.01em}
+.masthead .lede{font-family:"Newsreader",serif;font-weight:400;font-size:clamp(1.15rem,2.4vw,1.5rem);color:var(--ink-soft);max-width:40ch;line-height:1.4;margin:0 0 34px}
+
+.dossier{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:3px;overflow:hidden;margin-top:8px}
+.dossier div{background:var(--panel);padding:14px 16px}
+.dossier dt{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);margin:0 0 5px}
+.dossier dd{margin:0;font-size:13.5px;font-weight:500}
+
+.verify{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);border-radius:4px;padding:20px 22px;margin:34px 0 0;font-size:14px;line-height:1.55}
+.verify strong{font-weight:600}
+.verify .k{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-deep);display:block;margin-bottom:8px}
+
+.toc{padding:clamp(30px,4vw,46px) 0}
+.toc ol{list-style:none;counter-reset:t;margin:0;padding:0;columns:2;column-gap:44px}
+.toc li{counter-increment:t;break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--rule-soft);font-size:14.5px}
+.toc li::before{content:counter(t,decimal-leading-zero);font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--accent);margin-right:12px}
+.toc a{text-decoration:none}
+.toc a:hover{color:var(--accent)}
+
+section{padding:clamp(38px,6vw,74px) 0;border-top:1px solid var(--rule)}
+.sec-grid{display:grid;grid-template-columns:minmax(0,1fr) 264px;gap:clamp(24px,5vw,64px);align-items:start}
+.sec-head{margin:0 0 26px}
+.sec-head .num{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;color:var(--accent);display:block;margin-bottom:12px}
+.sec-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin:0;letter-spacing:-.01em}
+
+.body-col>p{max-width:66ch}
+.body-col>p,.body-col>ul,.body-col>ol{margin:0 0 1.15em}
+.body-col h3{font-family:"IBM Plex Sans",sans-serif;font-weight:600;font-size:1.06rem;margin:2em 0 .7em;letter-spacing:.005em}
+.body-col h4{font-family:"IBM Plex Sans",sans-serif;font-weight:600;font-size:.95rem;margin:1.6em 0 .5em;color:var(--ink-soft)}
+.body-col ul,.body-col ol{padding-left:1.25em;max-width:64ch}
+.body-col li{margin:.42em 0}
+.body-col strong{font-weight:600}
+.body-col .pull{font-family:"Newsreader",serif;font-weight:400;font-size:1.4rem;line-height:1.3;color:var(--ink);border-left:2px solid var(--accent);padding-left:20px;margin:1.5em 0;max-width:60ch;text-wrap:balance}
+
+.rail{position:sticky;top:24px;display:flex;flex-direction:column;gap:22px}
+.fig{border-top:2px solid var(--accent);padding-top:10px}
+.fig .n{font-family:"Newsreader",serif;font-weight:500;font-size:2.1rem;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums;display:block}
+.fig .l{font-size:12px;color:var(--ink-soft);margin-top:7px;line-height:1.4;display:block}
+.railnote{font-size:12.5px;color:var(--ink-soft);border-left:2px solid var(--rule);padding-left:14px;line-height:1.5}
+.railnote b{color:var(--ink);font-weight:600}
+
+.cite{font-family:"IBM Plex Mono",monospace;font-size:.62em;font-weight:500;vertical-align:super;line-height:0}
+.cite a{color:var(--accent);text-decoration:none;padding:0 1px}
+.cite a:hover{text-decoration:underline}
+
+.note{background:var(--panel);border:1px solid var(--rule);border-radius:4px;padding:18px 20px;margin:1.4em 0;font-size:14.5px;line-height:1.55;max-width:66ch}
+.note .tag{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:8px}
+.note p{margin:0}
+.note.warn{border-color:color-mix(in srgb,var(--flag) 40%,var(--rule));background:color-mix(in srgb,var(--flag) 7%,var(--panel))}
+.note.warn .tag{color:var(--flag)}
+
+.tbl-wrap{overflow-x:auto;margin:1.5em 0;border:1px solid var(--rule);border-radius:4px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:520px}
+caption{caption-side:bottom;text-align:left;font-size:12px;color:var(--ink-faint);padding:10px 14px;line-height:1.45}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--rule-soft);vertical-align:top}
+thead th{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);background:var(--panel);border-bottom:1px solid var(--rule)}
+tbody tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;font-family:"IBM Plex Mono",monospace}
+.confid{font-family:"IBM Plex Mono",monospace;font-size:11px;padding:1px 6px;border-radius:3px;border:1px solid var(--rule);white-space:nowrap}
+.c-high{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 40%,transparent)}
+.c-med{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 40%,transparent)}
+.c-low{color:var(--flag);border-color:color-mix(in srgb,var(--flag) 40%,transparent)}
+
+.kf{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden;margin:1.5em 0}
+.kf > div{background:var(--panel);padding:20px 22px}
+.kf h3{font-family:"Newsreader",serif;font-size:1.15rem;margin:0 0 6px;color:var(--accent)}
+.kf p{margin:0;font-size:14px;color:var(--ink-soft);line-height:1.5;max-width:none}
+.kf .big{font-family:"Newsreader",serif;font-size:1.7rem;color:var(--ink);display:block;margin-bottom:2px;font-variant-numeric:tabular-nums}
+
+.bib{padding-bottom:90px}
+.bib ol{margin:0;padding:0;list-style:none;counter-reset:b}
+.bib li{counter-increment:b;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--rule-soft);font-size:13px;line-height:1.5}
+.bib li::before{content:"["counter(b)"]";font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--accent)}
+.bib .meta{display:block;margin-top:4px;font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--ink-faint);letter-spacing:.03em}
+.bib a{color:var(--accent);word-break:break-word}
+
+.pitch{background:var(--ink);color:var(--bg);border-radius:5px;padding:clamp(28px,5vw,52px);margin:20px 0 70px}
+:root[data-theme="dark"] .pitch{background:var(--panel-2);color:var(--ink);border:1px solid var(--rule)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pitch{background:var(--panel-2);color:var(--ink);border:1px solid var(--rule)}}
+.pitch .eyebrow{color:var(--accent)}
+.pitch h2{font-size:clamp(1.6rem,3.2vw,2.2rem);margin:0 0 16px;color:inherit}
+.pitch p{max-width:62ch;opacity:.92;font-size:15px;margin:0 0 1em}
+.pitch .contact{font-family:"IBM Plex Mono",monospace;font-size:13px;margin-top:24px;display:flex;flex-wrap:wrap;gap:8px 26px}
+
+hr.soft{border:none;border-top:1px solid var(--rule-soft);margin:2em 0}
+.foot{font-size:12px;color:var(--ink-faint);padding:30px 0 60px;border-top:1px solid var(--rule);line-height:1.6}
+
+@media (max-width:900px){
+  .sec-grid{grid-template-columns:1fr}
+  .rail{position:static;flex-direction:row;flex-wrap:wrap;gap:18px}
+  .rail>*{flex:1 1 200px}
+  .toc ol{columns:1}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+@media print{
+  .progress,.rail{display:none}
+  body{background:#fff;color:#000;font-size:10.5pt}
+  section,.masthead{padding:14pt 0}
+  .sec-grid{grid-template-columns:1fr}
+  .pitch{background:#fff;color:#000;border:1px solid #999}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:8pt;color:#555;word-break:break-all}
+  .bib a::after{content:""}
+}
+</style>
+
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<div class="wrap" id="top">
+
+  <!-- ============ MASTHEAD ============ -->
+  <header class="masthead">
+    <p class="eyebrow">Shodh Research Brief &middot; Strategy &amp; Markets &middot; SR-2610</p>
+    <h1>Agile Coaching After AI</h1>
+    <p class="lede">The Agile transformation services market is being squeezed from two directions at once &mdash; and the two are easy to confuse. What that means for a boutique through 2028.</p>
+    <dl class="dossier">
+      <div><dt>Prepared for</dt><dd>Agility Consulting International</dd></div>
+      <div><dt>Prepared by</dt><dd>Shodh Research</dd></div>
+      <div><dt>Date</dt><dd>31 August 2026</dd></div>
+      <div><dt>Classification</dt><dd>Shared draft &mdash; not for redistribution</dd></div>
+      <div><dt>Scope</dt><dd>12 sections &middot; global, US / UK emphasis</dd></div>
+      <div><dt>Source register</dt><dd>16 sources, graded A&ndash;C</dd></div>
+    </dl>
+    <div class="verify">
+      <span class="k">Verification statement</span>
+      <p>No quantitative claim appears in this brief unless it resolves to a retrievable source listed in &sect;11. Each source is graded for authority: <strong>A</strong> &mdash; primary (originating institution, government body, peer-reviewed or preprint study, company filing); <strong>B</strong> &mdash; reputable secondary (established trade press or analyst commentary relaying a primary figure); <strong>C</strong> &mdash; commercial aggregator, single-practitioner data, or content marketing, used for directional context only and always flagged in text. Load-bearing claims are not permitted to rest on grade-C sources. Where sources disagree, the disagreement is shown rather than resolved by picking the convenient figure. One widely-repeated statistic &mdash; &ldquo;95% still affirm Agile principles&rdquo; &mdash; failed verification and is excluded; see &sect;10. Assembled from public sources 31 August 2026; two primary PDFs (the 2024 DORA report, the 17th State of Agile report) were retrieved but not machine-readable this cycle and their figures are graded accordingly.</p>
+    </div>
+  </header>
+
+  <!-- ============ TOC ============ -->
+  <nav class="toc rule-top" aria-label="Contents">
+    <p class="eyebrow">Contents</p>
+    <ol>
+      <li><a href="#s1">Executive summary</a></li>
+      <li><a href="#s2">Two forces on one buyer</a></li>
+      <li><a href="#s3">Defining and sizing the market</a></li>
+      <li><a href="#s4">The demand signal: what is happening to Agile roles</a></li>
+      <li><a href="#s5">The AI disruption vector</a></li>
+      <li><a href="#s6">Where enterprise transformation budget is moving</a></li>
+      <li><a href="#s7">Three scenarios for 2026&ndash;2028</a></li>
+      <li><a href="#s8">Leading indicators to monitor</a></li>
+      <li><a href="#s9">Exposure map: ACI service lines against the trends</a></li>
+      <li><a href="#s10">Methodology &amp; source grading</a></li>
+      <li><a href="#s11">Bibliography</a></li>
+      <li><a href="#s12">About Shodh &amp; next step</a></li>
+    </ol>
+  </nav>
+
+  <!-- ============ 1 ============ -->
+  <section id="s1">
+    <div class="sec-grid">
+      <div class="body-col">
+        <div class="sec-head"><span class="num">01</span><h2>Executive summary</h2></div>
+        <p>The market that pays for Agile coaching, Scaled Agile training, and enterprise transformation programmes is under pressure from two forces at once, and conflating them leads to the wrong strategy.</p>
+        <p><strong>The first force predates AI.</strong> The dedicated Agile role &mdash; Scrum Master, Agile Coach, Release Train Engineer &mdash; has been contracting since roughly 2022. Big-tech layoffs in 2022&ndash;2024 fell heavily on these roles on the stated logic that leadership did not perceive enough value to protect them.<span class="cite"><a href="#b13">13</a></span> The annual <em>State of Agile</em> survey&rsquo;s own participation fell from 3,220 respondents to 349 in two years,<span class="cite"><a href="#b5">5</a></span> and only 13% of the organisations that did respond in 2025 say Agile is &ldquo;deeply embedded.&rdquo;<span class="cite"><a href="#b5">5</a></span> UK practitioner trackers report contract-coaching demand down about 65% and day rates down about 30% between 2023 and 2025.<span class="cite"><a href="#b7">7</a></span> This is a mature-market correction: buyers who never saw clear ROI stopped paying for the role in a cost-cutting cycle.</p>
+        <p><strong>The second force is AI, and it changes the shape of the work, not just its price.</strong> AI coding assistants are used daily by roughly half of professional developers.<span class="cite"><a href="#b1">1</a></span> The measured productivity effect is real but sharply contested: a GitHub-funded controlled trial found a 55.8% task-speed gain,<span class="cite"><a href="#b2">2</a></span> while a 2025 study of experienced open-source developers found them 19% <em>slower</em> with AI, even as they believed they were faster.<span class="cite"><a href="#b3">3</a></span> What is not contested is the direction of team design: smaller teams, fewer ceremonies to facilitate, AI drafting the backlog and the retro notes, and agentic tooling absorbing coordination work a Scrum Master used to do. Gartner expects task-specific AI agents in 40% of enterprise applications by end-2026.<span class="cite"><a href="#b10">10</a></span></p>
+        <p><strong>Meanwhile the transformation budget has not shrunk &mdash; it has been relabelled.</strong> Accenture booked $5.9bn of &ldquo;advanced AI&rdquo; work in fiscal 2025, nearly double the prior year.<span class="cite"><a href="#b9">9</a></span> The same CIO who cancelled an Agile centre of excellence in 2023 is funding an AI-enablement programme in 2026. The capability being bought &mdash; help a large organisation change how it works &mdash; is unchanged. The vocabulary and the reference customers are not.</p>
+
+        <div class="kf">
+          <div><p><span class="big">3,220 &rarr; 349</span><em>State of Agile</em> survey respondents, 2023 to 2025 editions &mdash; a ~90% fall in participation.<span class="cite"><a href="#b5">5</a></span></p></div>
+          <div><p><span class="big">13%</span>of 2025 respondents say Agile is &ldquo;deeply embedded&rdquo; across the business.<span class="cite"><a href="#b5">5</a></span></p></div>
+          <div><p><span class="big">&minus;65%</span>UK contract Agile-coaching demand, mid-2023 to mid-2025; day rates &minus;30%.<span class="cite"><a href="#b7">7</a></span></p></div>
+          <div><p><span class="big">$5.9B</span>Accenture &ldquo;advanced AI&rdquo; bookings, FY2025 &mdash; nearly double the prior year.<span class="cite"><a href="#b9">9</a></span></p></div>
+        </div>
+
+        <h3>What this means for ACI</h3>
+        <ul>
+          <li>The pure-play &ldquo;Agile coaching and SAFe training&rdquo; offer is in structural decline and pricing pressure. Treating 2024&ndash;25 softness as a temporary dip is the main strategic risk.</li>
+          <li>The underlying demand &mdash; operating-model change in large enterprises and government &mdash; is intact and, in the AI framing, growing at double digits by every published estimate.<span class="cite"><a href="#b11">11</a></span></li>
+          <li>A firm that already runs large-scale change, embeds coaches, and works inside federal delivery constraints holds most of the hard-to-copy assets. What changes is the wrapper: from &ldquo;we make you Agile&rdquo; to &ldquo;we make AI-era delivery work at scale, safely.&rdquo;</li>
+          <li>The credible near-term wedge is the governance-and-stability gap AI is opening: adoption runs well ahead of guardrails (only ~49% of 2025 respondents report clear AI governance),<span class="cite"><a href="#b5">5</a></span> and the DORA programme has repeatedly linked unmanaged AI adoption to delivery instability.<span class="cite"><a href="#b4">4</a></span></li>
+        </ul>
+        <p>&sect;7 lays out three scenarios &mdash; <em>Managed Decline</em>, <em>Reinvention</em>, <em>Bifurcation</em>; &sect;9 maps ACI&rsquo;s service lines against them; &sect;12 proposes three research programmes Shodh can run as business-development collateral.</p>
+      </div>
+      <aside class="rail">
+        <div class="fig"><span class="n">2 forces</span><span class="l">A pre-AI market correction and an AI-driven change in the work act on the same buyer at once &mdash; the central tension of this brief.</span></div>
+        <p class="railnote"><b>The through-line:</b> the need for large-scale delivery change persists; the word &ldquo;Agile&rdquo; on the RFP does not.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ 2 ============ -->
+  <section id="s2">
+    <div class="sec-grid">
+      <div class="body-col">
+        <div class="sec-head"><span class="num">02</span><h2>Two forces on one buyer</h2></div>
+        <p>The enterprise buyer of transformation services in 2026 is cutting the Agile line item <em>and</em> funding an AI programme. Both are true, and the order in which they happened matters.</p>
+
+        <h3>Force one &mdash; the pre-AI correction</h3>
+        <p>The contraction in dedicated Agile roles began before generative AI was a budget consideration. It was driven by a cost cycle (the 2022&ndash;2024 tech layoffs), by persistent difficulty demonstrating return on coaching spend, and by a decade of framework fatigue. Practitioner and press analysis is consistent that Scrum Master and Agile Coach roles were disproportionately cut in the layoff waves, on the reasoning that their value was not visible to the executives making the cuts.<span class="cite"><a href="#b13">13</a></span></p>
+
+        <h3>Force two &mdash; AI changes the work</h3>
+        <p>Layered on top, from late 2023, AI began to remove or reshape parts of the delivery process the coach existed to support: story-writing, backlog grooming, status reporting, retrospective synthesis, and increasingly the coordination between teams. This is a different threat from a price war &mdash; it shrinks the surface area the role operates on rather than just the rate it commands.</p>
+
+        <p class="pull">The market correction explains the last three years. AI explains the next three.</p>
+
+        <h3>Why the distinction is decision-relevant</h3>
+        <ul>
+          <li>If ACI reads the softness as <em>only</em> force one, the implied strategy is &ldquo;wait for the cycle to turn.&rdquo; The cycle will not restore ceremony-facilitation demand that AI has absorbed.</li>
+          <li>If ACI reads it as <em>only</em> force two, it over-rotates to AI tooling &mdash; a crowded, commoditising layer &mdash; and misses that the buyer&rsquo;s deeper problem is still organisational change.</li>
+          <li>The correct read is that both forces point to the same destination: demand moves from &ldquo;coach our teams in a framework&rdquo; to &ldquo;make our AI-assisted delivery actually faster, safer, and auditable.&rdquo;</li>
+        </ul>
+
+        <div class="note">
+          <span class="tag">Why this matters for ACI</span>
+          <p>ACI&rsquo;s heritage &mdash; Lean, Kanban, flow, DORA-style delivery metrics, SAFe at scale &mdash; is the exact muscle the new demand needs. The asset is intact. The framing, the offer names, and the go-to-market keywords are what have gone stale.</p>
+        </div>
+      </div>
+      <aside class="rail">
+        <div class="fig"><span class="n">2022</span><span class="l">Approximate start of the dedicated-Agile-role contraction &mdash; before generative AI entered enterprise budgets.</span></div>
+        <p class="railnote"><b>Confidence:</b> the sequencing here is analyst judgement built on grade-B/C practitioner sources, not survey data. It is a framing, clearly marked as such.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ 3 ============ -->
+  <section id="s3">
+    <div class="sec-grid">
+      <div class="body-col">
+        <div class="sec-head"><span class="num">03</span><h2>Defining and sizing the market</h2></div>
+        <p>&ldquo;Agile coaching&rdquo; is not a line item analysts track cleanly. The nearest tracked category is <strong>Enterprise Agile Transformation Services</strong> &mdash; advisory, coaching, training, tooling implementation, and managed transformation programmes bundled together. Coaching and framework training sit inside it as the most labour-intensive, most commoditised layer.</p>
+
+        <h3>What the published estimates say</h3>
+        <p>Commercial market-research vendors publish figures for this category. They broadly agree on scale and on double-digit growth; they diverge widely on specifics, and none disclose full methodology. They are grade C and are used here only for direction.</p>
+
+        <div class="tbl-wrap">
+          <table>
+            <caption>Vendor estimates for Enterprise Agile Transformation Services. Methodologies undisclosed; figures diverge by more than the size of the coaching sub-segment. Directional only. Sources [11].</caption>
+            <thead><tr><th>Source</th><th class="num">2025 size</th><th class="num">Growth</th><th class="num">Forecast</th><th>Grade</th></tr></thead>
+            <tbody>
+              <tr><td>IMARC Group</td><td class="num">$49.0B</td><td class="num">16.0% CAGR</td><td class="num">$193.7B by 2034</td><td><span class="confid c-low">C</span></td></tr>
+              <tr><td>The Business Research Co.</td><td class="num">$48.75B</td><td class="num">18.5&ndash;18.6%</td><td class="num">$114.19B by 2030</td><td><span class="confid c-low">C</span></td></tr>
+              <tr><td>Other syndications</td><td class="num">~$50B</td><td class="num">~15% CAGR</td><td class="num">not consistent</td><td><span class="confid c-low">C</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note warn">
+          <span class="tag">Confidence flag</span>
+          <p>Treat these as directional: the category is measured in the tens of billions of dollars and expected to grow in the mid-to-high teens annually. Do not quote a single point figure to a client or investor as audited &mdash; the ~$79bn gap between IMARC&rsquo;s and TBRC&rsquo;s late-decade forecasts exceeds most estimates of the entire current coaching sub-segment. Note also that these same vendors now attribute the growth to &ldquo;enterprise adoption of cloud and AI&rdquo; &mdash; the category is being redefined around AI inside the market models themselves.<span class="cite"><a href="#b11">11</a></span></p>
+        </div>
+
+        <h3>The segment actually under pressure</h3>
+        <p>Headline growth masks a split. The advisory-and-programme layer &mdash; senior transformation consultants, operating-model design, portfolio-level change &mdash; is holding or growing. The <strong>staff-augmentation coaching layer</strong> &mdash; placing certified Scrum Masters and Agile Coaches on day rates, running open-enrolment certification courses &mdash; is where the contraction, the commoditisation, and the AI substitution all land. ACI operates in both; the strategic question is the mix.</p>
+        <p>North America is consistently cited as the largest regional market, roughly 32% share in 2025,<span class="cite"><a href="#b11">11</a></span> supported by government and regulated-industry demand &mdash; the part least exposed to a pure price collapse and most exposed to compliance-driven demand for governed AI delivery.</p>
+      </div>
+      <aside class="rail">
+        <div class="fig"><span class="n">~$49B</span><span class="l">Rough 2025 size of the enterprise Agile transformation services category, per vendor models.<span class="cite"><a href="#b11">11</a></span></span></div>
+        <div class="fig"><span class="n">$79B</span><span class="l">Gap between two vendors&rsquo; late-decade forecasts &mdash; larger than the coaching sub-segment itself.</span></div>
+        <p class="railnote"><b>Grade C.</b> All dollar figures in this section are commercial market reports with undisclosed methods. Scale and growth <em>direction</em> only.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ 4 ============ -->
+  <section id="s4">
+    <div class="sec-grid">
+      <div class="body-col">
+        <div class="sec-head"><span class="num">04</span><h2>The demand signal: what is happening to Agile roles</h2></div>
+        <p>Four independent data streams point the same way. Each has weaknesses, noted below; together they are hard to dismiss.</p>
+
+        <h3>4.1 &mdash; The job market has contracted</h3>
+        <p>Practitioner analysis by Andy Kidd, drawing on the UK job-market tracker IT Jobs Watch, reports contract Agile-coaching roles falling from about 127 in mid-2023 to about 44 by mid-2025 &mdash; near 65% &mdash; with permanent postings very rare and advertised day rates dropping from roughly &pound;625 to &pound;435.<span class="cite"><a href="#b7">7</a></span> US-specific equivalents are weaker in the public record, but the 2022&ndash;2024 layoff waves at Meta, Amazon, Google and others are widely reported to have fallen disproportionately on Agile-delivery roles.<span class="cite"><a href="#b13">13</a></span></p>
+
+        <h3>4.2 &mdash; Training and certification interest has fallen sharply</h3>
+        <p>Stefan Wolpers (Age of Product), a Professional Scrum Trainer, published his own business metrics: the share of his students who were entry-level Scrum Masters fell from 49% in 2020 to under 5% in 2024, and by 2025 he had stopped offering public Scrum Master classes.<span class="cite"><a href="#b8">8</a></span></p>
+
+        <div class="tbl-wrap">
+          <table>
+            <caption>Entry-level Scrum Masters as a share of one Professional Scrum Trainer&rsquo;s class enrolment. The author states the data is &ldquo;not representative.&rdquo; Source [8].</caption>
+            <thead><tr><th>Year</th><th class="num">Share of class</th></tr></thead>
+            <tbody>
+              <tr><td>2020</td><td class="num">49%</td></tr>
+              <tr><td>2021</td><td class="num">26%</td></tr>
+              <tr><td>2022</td><td class="num">24%</td></tr>
+              <tr><td>2023</td><td class="num">17%</td></tr>
+              <tr><td>2024</td><td class="num">&lt;5%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>4.3 &mdash; The <em>State of Agile</em> survey itself is shrinking &mdash; and so is conviction</h3>
+        <p>The annual <em>State of Agile Report</em> (published by Digital.ai) is the sector&rsquo;s longest-running benchmark. Its own trajectory is now part of the story: 3,220 respondents in the 2023 edition, 788 in 2024, 349 in 2025.<span class="cite"><a href="#b5">5</a></span> Within the 2025 edition:</p>
+        <ul>
+          <li>Only <strong>13%</strong> say Agile is deeply embedded across the business; only <strong>27%</strong> say Agile enables value delivery.<span class="cite"><a href="#b5">5</a></span></li>
+          <li><strong>76%</strong> report pressure to prove Agile&rsquo;s ROI; <strong>79%</strong> report cost-control pressure.<span class="cite"><a href="#b5">5</a></span></li>
+          <li><strong>63%</strong> say they struggle to deliver reliable, high-quality software &mdash; up 12 points year on year.<span class="cite"><a href="#b5">5</a></span></li>
+          <li>Only <strong>15%</strong> say business leaders are actively involved in shaping Agile practice.<span class="cite"><a href="#b5">5</a></span></li>
+        </ul>
+        <p>For context, the 17th edition (2023 data, 788 respondents) reported 71% of organisations using Agile in the SDLC, SAFe as the leading enterprise scaling framework at ~26%, and team-level Scrum at ~63%.<span class="cite"><a href="#b6">6</a></span></p>
+
+        <div class="note warn">
+          <span class="tag">Verification note on a widely-quoted number</span>
+          <p>Several secondary articles claim &ldquo;95% of organisations have Agile in place&rdquo; and &ldquo;SAFe is used by 35%.&rdquo; These do <em>not</em> match Digital.ai&rsquo;s published <em>State of Agile</em> figures (71% and ~26% in the 17th edition). The 95% figure appears to originate from a different instrument &mdash; a Forrester &ldquo;State of Agile Development&rdquo; survey &mdash; which Shodh could not verify against a primary Forrester document this cycle. It is excluded from this brief&rsquo;s conclusions.</p>
+        </div>
+
+        <h3>4.4 &mdash; &ldquo;Post-Agile&rdquo; is mostly re-labelling &mdash; which matters commercially</h3>
+        <p>The <code>#PostAgile</code> discourse and the shift to &ldquo;product operating models&rdquo; are real in language but, on close reading, describe the same practices &mdash; autonomous teams, outcome orientation, continuous discovery, iterative delivery &mdash; under new names, often with governance and architectural oversight layered back on.<span class="cite"><a href="#b13">13</a></span> Secondary reporting attributes to PMI&rsquo;s 2023 <em>Pulse of the Profession</em> the first recorded decline in organisations reporting Agile use;<span class="cite"><a href="#b13">13</a></span> Shodh did not verify this against the PMI primary and treats it as grade C.</p>
+        <p class="pull">Buyers have not stopped needing the capability. They have stopped writing &ldquo;Agile&rdquo; in the RFP title.</p>
+        <p>The commercial implication is precise: a firm whose entire go-to-market is keyed to that word loses pipeline visibility even where the need persists.</p>
+      </div>
+      <aside class="rail">
+        <div class="fig"><span class="n">&minus;65%</span><span class="l">UK contract Agile-coaching demand, mid-2023 &rarr; mid-2025.<span class="cite"><a href="#b7">7</a></span></span></div>
+        <div class="fig"><span class="n">49% &rarr; &lt;5%</span><span class="l">Entry-level Scrum Masters as a share of one trainer&rsquo;s classes, 2020 &rarr; 2024.<span class="cite"><a href="#b8">8</a></span></span></div>
+        <p class="railnote"><b>Confidence:</b> 4.1 is grade C (UK-only, primary article returned an access error). 4.2 is grade C (single trainer, self-declared non-representative). 4.3 is grade B (published report via detailed secondary summary; small 2025 sample). The <em>convergence</em> of four weak-to-moderate signals is the argument, not any single one.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ 5 ============ -->
+  <section id="s5">
+    <div class="sec-grid">
+      <div class="body-col">
+        <div class="sec-head"><span class="num">05</span><h2>The AI disruption vector</h2></div>
+        <p>AI does not compete with Agile coaching on price. It removes some of the work the coach coordinated, and it creates a new problem &mdash; delivery stability under AI &mdash; that a coaching-adjacent firm is well placed to sell into.</p>
+
+        <h3>5.1 &mdash; Adoption is settled; the productivity claim is not</h3>
+        <p>The Stack Overflow 2025 Developer Survey &mdash; the largest annual developer census &mdash; found <strong>84%</strong> of respondents using or planning to use AI tools, and <strong>51%</strong> of professional developers using them daily.<span class="cite"><a href="#b1">1</a></span> The size of the productivity effect is genuinely disputed, and the disagreement is instructive:</p>
+
+        <div class="kf">
+          <div><h3>+55.8% faster</h3><p>Task completion for developers given GitHub Copilot vs a control group, in a controlled experiment (implement an HTTP server in JavaScript). Study by GitHub/Microsoft-affiliated researchers; single narrow task.<span class="cite"><a href="#b2">2</a></span></p></div>
+          <div><h3>&minus;19% slower</h3><p>Time to complete real issues on their own mature open-source projects, for 16 experienced developers, <em>with</em> AI allowed &mdash; despite those developers estimating they had been sped up ~20%.<span class="cite"><a href="#b3">3</a></span></p></div>
+        </div>
+
+        <p>McKinsey research is widely cited for a 20&ndash;45% productivity range on software-engineering tasks;<span class="cite"><a href="#b12">12</a></span> Shodh could not verify this against a McKinsey primary this cycle (grade C). The Stack Overflow data adds a crucial qualifier: only <strong>3.1%</strong> of developers &ldquo;highly trust&rdquo; the accuracy of AI output and <strong>45.7%</strong> distrust it; favourability toward AI tools has fallen to about 60%, down from over 70% in prior years.<span class="cite"><a href="#b1">1</a></span></p>
+
+        <h3>5.2 &mdash; The stability paradox: the opening for a delivery-quality practice</h3>
+        <p>The DORA (DevOps Research and Assessment) programme&rsquo;s 2024 <em>Accelerate State of DevOps</em> report found AI adoption positively associated with individual productivity, flow, and job satisfaction &mdash; but negatively associated with software delivery stability, with larger batch sizes identified as a mechanism and roughly 39% of respondents expressing little or no trust in AI-generated code.<span class="cite"><a href="#b4">4</a></span></p>
+        <blockquote class="note"><span class="tag">DORA 2024, dora.dev [4] &mdash; landing-page text; full quantitative tables in the report PDF, not machine-read this cycle</span>
+        <p>&ldquo;AI adoption significantly increases individual productivity&hellip; However, it also negatively impacts software delivery stability, reminding teams that fundamentals like small batch sizes and robust testing remain crucial.&rdquo;</p></blockquote>
+        <p>This is the clearest strategic opening in the brief. AI is generating a measurable, named delivery-engineering problem &mdash; instability, unreviewed code volume, eroded testing discipline &mdash; squarely in the domain of a firm that already sells flow, batch-size discipline, and delivery coaching. The service just has to be named for the problem the client now has.</p>
+
+        <h3>5.3 &mdash; Why this hits the coaching role specifically</h3>
+        <ul>
+          <li><strong>Fewer, smaller teams.</strong> If AI compresses delivery headcount, the coach-to-team ratio falls with it. No serious forecast has teams getting larger.</li>
+          <li><strong>Fewer ceremonies to facilitate.</strong> AI tools draft user stories, summarise retrospectives, generate status reports, maintain backlogs. The 2025 <em>State of Agile</em> data shows 18% of organisations already using AI for Agile prioritisation.<span class="cite"><a href="#b5">5</a></span></li>
+          <li><strong>Agentic coordination.</strong> Gartner projects task-specific AI agents in 40% of enterprise applications by end-2026 (from under 5% in 2025), and at least 15% of day-to-day work decisions made autonomously via agentic AI by 2028.<span class="cite"><a href="#b10">10</a></span> Coordination and hand-off management &mdash; a core Scrum Master function &mdash; is exactly what this targets.</li>
+          <li><strong>Role consolidation.</strong> Practitioner reporting describes Scrum Master, delivery management and project management merging into a single &ldquo;Delivery Manager&rdquo; role.<span class="cite"><a href="#b13">13</a></span></li>
+        </ul>
+
+        <div class="note warn">
+          <span class="tag">Counter-weight</span>
+          <p>Gartner also predicts more than 40% of agentic-AI projects will be cancelled by end-2027 on cost and unclear value.<span class="cite"><a href="#b10">10</a></span> The disruption is directionally strong but its <em>pace</em> is genuinely uncertain &mdash; which is why &sect;7 uses scenarios rather than a single forecast.</p>
+        </div>
+      </div>
+      <aside class="rail">
+        <div class="fig"><span class="n">84%</span><span class="l">of developers use or plan to use AI tools; 51% of professionals daily.<span class="cite"><a href="#b1">1</a></span></span></div>
+        <div class="fig"><span class="n">3.1%</span><span class="l">of developers &ldquo;highly trust&rdquo; AI output accuracy; 45.7% distrust it.<span class="cite"><a href="#b1">1</a></span></span></div>
+        <p class="railnote"><b>Grade A</b> for the two productivity studies ([2], [3]) &mdash; but they measure different tasks and populations and must not be averaged. The honest position: large effect, unknown sign in many real contexts.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ 6 ============ -->
+  <section id="s6">
+    <div class="sec-grid">
+      <div class="body-col">
+        <div class="sec-head"><span class="num">06</span><h2>Where enterprise transformation budget is moving</h2></div>
+        <p>The clearest evidence that transformation demand has not disappeared &mdash; only changed labels &mdash; is in the large consultancies&rsquo; own reporting.</p>
+        <p>Accenture&rsquo;s fiscal 2025 results (year ended 31 August 2025) put &ldquo;advanced AI&rdquo; &mdash; generative, agentic and physical AI &mdash; new bookings at $5.9bn, nearly double the prior year, on $2.7bn of related revenue, roughly triple the prior year.<span class="cite"><a href="#b9">9</a></span> Secondary reporting attributes to BCG that AI-related work generated roughly 25% of 2025 revenue (about $3.6bn of $14.4bn), with AI services growing about 25% year on year.<span class="cite"><a href="#b14">14</a></span></p>
+
+        <p class="pull">Same buyer, same &ldquo;change how we work at scale&rdquo; need, same delivery-coaching muscle &mdash; re-procured under an AI heading, often at higher rates than Agile coaching commanded.</p>
+
+        <div class="tbl-wrap">
+          <table>
+            <caption>Consultancy AI revenue and bookings signals. Accenture figures from company results [9]; BCG figures via secondary reporting [14].</caption>
+            <thead><tr><th>Firm</th><th>Metric</th><th class="num">Value</th><th>Grade</th></tr></thead>
+            <tbody>
+              <tr><td>Accenture</td><td>&ldquo;Advanced AI&rdquo; new bookings, FY25</td><td class="num">$5.9B</td><td><span class="confid c-high">A</span></td></tr>
+              <tr><td>Accenture</td><td>&ldquo;Advanced AI&rdquo; revenue, FY25</td><td class="num">$2.7B</td><td><span class="confid c-high">A</span></td></tr>
+              <tr><td>BCG</td><td>AI-related work as share of 2025 revenue</td><td class="num">~25%</td><td><span class="confid c-low">C</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>The through-line: a boutique that can credibly attach to the AI heading participates in a growing market; one that cannot is competing for a shrinking share of the old one.</p>
+      </div>
+      <aside class="rail">
+        <div class="fig"><span class="n">$5.9B</span><span class="l">Accenture advanced-AI bookings, FY2025, ~2&times; the prior year.<span class="cite"><a href="#b9">9</a></span></span></div>
+        <p class="railnote"><b>Grade A</b> (company results). This single data point is the strongest evidence that the transformation budget migrated rather than evaporated.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ 7 ============ -->
+  <section id="s7">
+    <div class="sec-grid">
+      <div class="body-col">
+        <div class="sec-head"><span class="num">07</span><h2>Three scenarios for 2026&ndash;2028</h2></div>
+        <p>The evidence supports a confident <em>direction</em> and an uncertain <em>speed</em>. Rather than a single forecast, Shodh models three scenarios. They are not equally likely; the second is Shodh&rsquo;s central case. These are analyst judgements, not survey data.</p>
+
+        <div class="kf">
+          <div><h3>A &mdash; Managed Decline</h3><p>AI productivity gains land nearer the optimistic studies. Team sizes fall 20&ndash;30% across large IT organisations by 2028. The dedicated Scrum Master / Agile Coach role is largely absorbed into delivery-management and platform roles. Open-enrolment certification revenue keeps sliding. The advisory layer survives but competes head-on with the Big Four&rsquo;s AI-transformation practices. <strong>Boutique implication:</strong> pure-play Agile firms consolidate or exit; survivors moved into AI-delivery enablement early.</p></div>
+          <div><h3>B &mdash; Reinvention <em>(Shodh central case)</em></h3><p>AI gains are real but uneven (per DORA and METR), and stability, governance and quality problems become the dominant enterprise pain by 2027. Demand shifts from &ldquo;coach our teams in Scrum&rdquo; to &ldquo;make our AI-assisted delivery safe, compliant and actually faster.&rdquo; The services market keeps growing at low-to-mid teens<span class="cite"><a href="#b11">11</a></span> but the winning offer is re-specified around AI-era delivery engineering and governance. <strong>Boutique implication:</strong> firms that rebrand the capability and build 2&ndash;3 credible AI-delivery references in 2026 do well; the repositioning window is ~12&ndash;18 months.</p></div>
+          <div><h3>C &mdash; Bifurcation</h3><p>The agentic-AI backlash Gartner anticipates (40%+ project cancellations by 2027)<span class="cite"><a href="#b10">10</a></span> materialises. Enterprises pull back to human-led delivery with AI as assist. &ldquo;Agile&rdquo; stays unfashionable but the practices, and the coaching demand, partially recover under product-operating-model branding. A two-tier market forms: commodity coaching offshored and automated; premium operating-model advisory priced up. <strong>Boutique implication:</strong> viable at either end, not the middle &mdash; requires an explicit tier choice.</p></div>
+        </div>
+
+        <p>&sect;8 lists the signposts that will indicate which scenario is unfolding.</p>
+      </div>
+      <aside class="rail">
+        <div class="fig"><span class="n">12&ndash;18 mo</span><span class="l">Shodh&rsquo;s estimate of the window to reposition before the AI-delivery reference market closes to newcomers (Scenario B).</span></div>
+        <p class="railnote"><b>This section is analyst judgement.</b> It is built on the graded evidence in &sect;3&ndash;&sect;6 but the scenarios themselves are not sourced claims and should not be cited as data.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ 8 ============ -->
+  <section id="s8">
+    <div class="sec-grid">
+      <div class="body-col">
+        <div class="sec-head"><span class="num">08</span><h2>Leading indicators to monitor</h2></div>
+        <p>Six public signals, refreshable quarterly or annually, will show which scenario is unfolding before it is obvious in ACI&rsquo;s pipeline.</p>
+
+        <div class="tbl-wrap">
+          <table>
+            <caption>Monitoring set. Each indicator is public and can be tracked without primary research.</caption>
+            <thead><tr><th>Indicator</th><th>Source</th><th>Reading</th></tr></thead>
+            <tbody>
+              <tr><td>Next <em>State of Agile</em> respondent count &amp; &ldquo;deeply embedded&rdquo; %</td><td>Digital.ai [5]</td><td>Both keep falling &rarr; A; stabilise &rarr; C</td></tr>
+              <tr><td>Developer trust in AI output (annual)</td><td>Stack Overflow [1], DORA [4]</td><td>Falling trust + rising instability &rarr; B</td></tr>
+              <tr><td>Big Four agentic-delivery bookings</td><td>Accenture / peer results [9]</td><td>Continued growth &rarr; A or B</td></tr>
+              <tr><td>Agentic-AI project cancellation rate vs Gartner&rsquo;s 40%</td><td>Gartner [10] + trade press</td><td>At or above 40% &rarr; C</td></tr>
+              <tr><td>Federal / enterprise RFP language: &ldquo;Agile&rdquo; vs &ldquo;AI-enabled delivery&rdquo; vs &ldquo;product&rdquo;</td><td>SAM.gov, public solicitations</td><td>Direct read on which wrapper wins in ACI&rsquo;s core market</td></tr>
+              <tr><td>Certification-body volumes (Scrum Alliance, Scrum.org, Scaled Agile)</td><td>Bodies&rsquo; own disclosures</td><td>Sustained decline &rarr; A</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note">
+          <span class="tag">Offer</span>
+          <p>Shodh can maintain this as a quarterly signpost tracker for ACI, each issue graded to the same standard as this brief. See &sect;12, programme B.</p>
+        </div>
+      </div>
+      <aside class="rail">
+        <div class="fig"><span class="n">6</span><span class="l">public indicators that pre-signal the scenario, ahead of ACI&rsquo;s own pipeline data.</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ 9 ============ -->
+  <section id="s9">
+    <div class="sec-grid">
+      <div class="body-col">
+        <div class="sec-head"><span class="num">09</span><h2>Exposure map: ACI service lines against the trends</h2></div>
+        <p>Framed for a firm with ACI&rsquo;s public profile: Agile / Lean / SAFe / Kanban training and coaching heritage, an operations and DevOps practice, and a federal delivery footprint including data-services work.<span class="cite"><a href="#b15">15</a></span> Shodh has not seen ACI&rsquo;s financials; the following are options, not a plan ranked to a P&amp;L.</p>
+
+        <div class="tbl-wrap">
+          <table>
+            <caption>Directional exposure. &ldquo;Tailwind / Headwind&rdquo; is Shodh analyst judgement against the &sect;3&ndash;&sect;6 evidence.</caption>
+            <thead><tr><th>Service line</th><th>Direction</th><th>Move</th></tr></thead>
+            <tbody>
+              <tr><td>Open-enrolment SAFe / Scrum Master certification</td><td><span class="confid c-low">Headwind</span></td><td>Convert to client-embedded enablement (below)</td></tr>
+              <tr><td>Day-rate coach staffing</td><td><span class="confid c-low">Headwind</span></td><td>Reposition as AI-era delivery assurance pods</td></tr>
+              <tr><td>Operating-model / portfolio advisory</td><td><span class="confid c-med">Holding</span></td><td>Re-title around AI-enabled operating model</td></tr>
+              <tr><td>DevOps / flow / DORA-metrics practice</td><td><span class="confid c-high">Tailwind</span></td><td>Lead with it &mdash; this is the &sect;5.2 opening</td></tr>
+              <tr><td>Federal data-services delivery</td><td><span class="confid c-high">Tailwind</span></td><td>Add governed-AI delivery operating model</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4>1. Re-specify the flagship offer around the problem AI creates</h4>
+        <p>&ldquo;AI-era delivery assurance&rdquo; &mdash; flow and batch-size discipline when AI is generating code volume, review-capacity planning, test-coverage governance, change-stability metrics. Sells the exact muscle ACI has against a pain the client will acknowledge in 2026. Evidence base: DORA stability findings,<span class="cite"><a href="#b4">4</a></span> the governance gap in <em>State of Agile</em>.<span class="cite"><a href="#b5">5</a></span></p>
+
+        <h4>2. Lead federal accounts with governed-AI delivery, not Agile maturity</h4>
+        <p>ACI&rsquo;s federal / defense data-services position is the least price-exposed part of its base and the most exposed to compliance-driven demand for auditable, governed AI adoption. A &ldquo;secure AI delivery operating model for federal programmes&rdquo; offer aligns with where budget is being authorised and with existing contract vehicles.</p>
+
+        <h4>3. Convert commodity training into embedded enablement</h4>
+        <p>Open-enrolment certification revenue is structurally declining.<span class="cite"><a href="#b7">7</a></span><span class="cite"><a href="#b8">8</a></span> Redirect the training capability toward client-embedded enablement of AI tooling in delivery teams &mdash; role redesign as Scrum Master merges with delivery management, prompt-and-review practice, agent supervision. Same trainers, higher-value engagement, stickier.</p>
+
+        <h4>4. Fix the pipeline-visibility problem</h4>
+        <p>If buyers have stopped writing &ldquo;Agile&rdquo; in RFPs, ACI&rsquo;s BD keyword and account-targeting model is now missing live demand. A deliberate re-tag of the service catalogue and outbound language toward &ldquo;delivery performance,&rdquo; &ldquo;AI-enabled operating model&rdquo; and &ldquo;product operating model&rdquo; is low-cost and near-term.</p>
+
+        <h4>5. Decide the tier (Scenario C hedge)</h4>
+        <p>If the middle of the market hollows out, pre-commit to the premium operating-model-advisory tier rather than defend commodity coaching against automation and offshore pricing.</p>
+      </div>
+      <aside class="rail">
+        <div class="fig"><span class="n">2</span><span class="l">service lines with a clear tailwind: the DORA/flow practice and federal data-services delivery.</span></div>
+        <p class="railnote"><b>Judgement, not data.</b> The direction calls in the table are Shodh&rsquo;s reading of the graded evidence, not sourced findings. Prioritisation needs ACI revenue-mix and pipeline data.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ 10 ============ -->
+  <section id="s10">
+    <div class="sec-grid">
+      <div class="body-col">
+        <div class="sec-head"><span class="num">10</span><h2>Methodology &amp; source grading</h2></div>
+        <p>Research was conducted in a single cycle on 31 August 2026 using open web sources. Each candidate claim was traced toward its origin. Where a primary document was reachable and readable it was used and graded A. Where only a credible secondary summary was reachable, the claim was graded B and the gap recorded. Claims resting on a single self-interested party, a small or non-representative sample, a commercial aggregator, or a forward prediction were graded C regardless of how widely repeated. Load-bearing conclusions do not rest on a grade-C source alone.</p>
+
+        <div class="tbl-wrap">
+          <table>
+            <caption>Source-grade key.</caption>
+            <thead><tr><th>Grade</th><th>Meaning</th><th>Permitted use</th></tr></thead>
+            <tbody>
+              <tr><td><span class="confid c-high">A</span></td><td>Primary: originating institution, government body, peer-reviewed / preprint study, company filing</td><td>Quotable to clients and investors with attribution</td></tr>
+              <tr><td><span class="confid c-med">B</span></td><td>Reputable secondary relaying a primary figure, or primary retrieved but not fully machine-readable this cycle</td><td>Usable with the &ldquo;reported by&rdquo; qualifier retained</td></tr>
+              <tr><td><span class="confid c-low">C</span></td><td>Commercial aggregator, single-practitioner data, content marketing, or analyst prediction</td><td>Directional context only; never load-bearing alone</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Claims quarantined from the conclusions</h3>
+        <ul>
+          <li><strong>&ldquo;95% still affirm Agile principles&rdquo; / &ldquo;SAFe 35%.&rdquo;</strong> Contradicts Digital.ai&rsquo;s published figures; attributed to an unverified Forrester instrument. Excluded.</li>
+          <li><strong>McKinsey 20&ndash;45% productivity range.</strong> Secondary paraphrase only; not verified to a McKinsey primary this cycle. Cited once, grade C, not load-bearing.</li>
+          <li><strong>PMI 2023 <em>Pulse of the Profession</em> &ldquo;first decline.&rdquo;</strong> Secondary mention only; PMI primary not checked. Grade C.</li>
+          <li><strong>Per-role US job-loss figures.</strong> No reliable public series located; US role contraction is inferred from layoff reporting, not measured.</li>
+        </ul>
+
+        <h3>Known limitations</h3>
+        <ul>
+          <li><strong>Geographic skew.</strong> The strongest role-contraction data is UK contract-market data. US and federal dynamics are inferred.</li>
+          <li><strong>Survivorship in survey data.</strong> As <em>State of Agile</em> participation collapses, the remaining respondents may skew committed or disillusioned; the percentages are less stable than in prior years.</li>
+          <li><strong>Two primary PDFs unread.</strong> The full 2024 DORA report and the 17th State of Agile PDF were not machine-readable this cycle; a follow-up would incorporate their full tables and could raise [4] and [6] to grade A.</li>
+          <li><strong>Market-size figures are vendor models.</strong> Included for scale and growth direction only.</li>
+          <li><strong>No access to ACI internals.</strong> &sect;9 lists options, not a prioritised plan.</li>
+        </ul>
+
+        <div class="note">
+          <span class="tag">Corrections</span>
+          <p>If any figure here is shown to be misattributed or superseded, Shodh will issue a dated correction to this document. The verification standard is only worth what the correction discipline behind it is worth.</p>
+        </div>
+      </div>
+      <aside class="rail">
+        <div class="fig"><span class="n">A / B / C</span><span class="l">Every source in &sect;11 carries an authority grade. Load-bearing claims never rest on C alone.</span></div>
+        <p class="railnote"><b>4 claims quarantined</b> from the conclusions despite wide circulation &mdash; listed in full at left.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ 11 BIBLIOGRAPHY ============ -->
+  <section id="s11" class="bib">
+    <div class="sec-head"><span class="num">11</span><h2>Bibliography</h2></div>
+    <ol>
+      <li id="b1">Stack Overflow &mdash; <em>2025 Developer Survey</em>, AI section. 84% use or plan to use AI tools; 51% of professional developers daily (50.6%); 3.1% &ldquo;highly trust&rdquo; AI accuracy (2.7% among professionals); 45.7% somewhat/highly distrust; favourability ~60% (22.9% + 36.8%), down from 70%+. Primary survey page accessed directly. <a href="https://survey.stackoverflow.co/2025/ai">survey.stackoverflow.co/2025/ai</a><span class="meta">Grade A &middot; primary annual survey</span></li>
+      <li id="b2">Peng, Kalliamvakou, Cihon, Demirer &mdash; &ldquo;The Impact of AI on Developer Productivity: Evidence from GitHub Copilot,&rdquo; arXiv:2302.06590 (2023). Treatment group &ldquo;completed the task 55.8% faster than the control group&rdquo; (HTTP server in JavaScript). Abstract accessed on arXiv. Authors GitHub/Microsoft-affiliated; single narrow task &mdash; low generalisability. <a href="https://arxiv.org/abs/2302.06590">arxiv.org/abs/2302.06590</a><span class="meta">Grade A &middot; controlled study (result); low external validity</span></li>
+      <li id="b3">METR &mdash; &ldquo;Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity,&rdquo; arXiv:2507.09089 (July 2025). 16 experienced developers; 19% slower with AI allowed; post-hoc self-estimate +20% faster; pre-study forecast +24%. Tools primarily Cursor Pro with Claude 3.5/3.7 Sonnet. Verified via METR write-up and independent coverage (Simon Willison). <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">metr.org</a><span class="meta">Grade A &middot; primary study (result); small sample</span></li>
+      <li id="b4">DORA / Google Cloud &mdash; <em>Accelerate State of DevOps Report 2024</em>. AI adoption positively associated with individual productivity, flow, satisfaction; negatively associated with delivery stability; batch-size mechanism; ~39% little/no trust in AI-generated code. Landing page accessed directly; full quantitative PDF not machine-read this cycle; specific percentages via consistent secondary summaries (GetDX, Mezmo). <a href="https://dora.dev/research/2024/dora-report/">dora.dev/research/2024/dora-report/</a><span class="meta">Grade B &middot; primary programme, PDF not fully read</span></li>
+      <li id="b5">Digital.ai &mdash; <em>18th State of Agile Report (2025)</em>, via detailed secondary summary by Pawel Rola. 349 respondents (vs 788 in 2024, 3,220 in 2023); 13% &ldquo;deeply embedded&rdquo;; 27% &ldquo;Agile enables value delivery&rdquo;; 76% ROI pressure; 79% cost pressure; 63% quality struggle (+12 pts); 15% active leader involvement; SAFe 44%; 74% hybrid/homegrown; 84% use/plan AI tools; 18% use AI for prioritisation; 49% have AI governance guardrails. <a href="https://pawelrola.com/18th-state-of-agile-report-2025-10-key-insights-shaping-modern-agile-organizations/">pawelrola.com</a><span class="meta">Grade B &middot; published report via secondary summary; small sample</span></li>
+      <li id="b6">Digital.ai &mdash; <em>17th State of Agile Report</em> (2023 data, 788 respondents): ~71% use Agile in the SDLC; SAFe leading enterprise scaling framework ~26%; 22% no mandated framework; team-level Scrum ~63%; 42% hybrid. Primary PDF (info.digital.ai) retrieved but not machine-readable this cycle; figures via the publisher&rsquo;s own summary and multiple consistent recaps (pmwares, KnowledgeHut). <a href="https://digital.ai/resource-center/analyst-reports/state-of-agile-report/">digital.ai</a><span class="meta">Grade B &middot; primary retrieved, not machine-readable</span></li>
+      <li id="b7">Andy Kidd &mdash; &ldquo;What Happened to Agile?&rdquo; Parts 1&ndash;2 (Medium, 2025), citing IT Jobs Watch: UK contract Agile-coaching roles ~127 (mid-2023) &rarr; ~44 (mid-2025); day rates ~&pound;625 &rarr; ~&pound;435; ~5 permanent postings in a six-month window. Underlying IT Jobs Watch series not independently retrieved; the primary article returned HTTP 403 during research; figures taken from consistent secondary citation. <a href="https://medium.com/@conversationsthatcount/what-happened-to-agile-437877860ba6">medium.com</a><span class="meta">Grade C &middot; practitioner analysis, primary inaccessible</span></li>
+      <li id="b8">Age of Product (Stefan Wolpers) &mdash; &ldquo;Scrum Master: Is an Era Coming to an End?&rdquo; Author&rsquo;s own class-enrolment and survey-participation records 2020&ndash;2024 (entry-level Scrum Masters 49% of class in 2020 &rarr; &lt;5% in 2024); author states the data is &ldquo;not representative.&rdquo; Accessed via publisher page. <a href="https://age-of-product.com/scrum-master-decline/">age-of-product.com</a><span class="meta">Grade C &middot; single-practitioner, self-declared non-representative</span></li>
+      <li id="b9">Accenture plc &mdash; Q4 &amp; full-year fiscal 2025 results (year ended 31 August 2025), announced 25 September 2025. &ldquo;Advanced AI&rdquo; (generative + agentic + physical) bookings $5.9bn (nearly doubled YoY); related revenue $2.7bn (roughly tripled); Q4 revenue $17.6bn; new bookings $21.3bn. Accessed via CIO Dive and Outlook Business reporting of the earnings call; primary release public at investor.accenture.com. <a href="https://www.ciodive.com/news/accenture-generative-ai-revenue-skills-training-data-modernization/761161/">ciodive.com</a><span class="meta">Grade A &middot; company results (via trade press relaying the call)</span></li>
+      <li id="b10">Gartner press releases: &ldquo;Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027&rdquo; (25 June 2025); &ldquo;Gartner Predicts 40% of Enterprise Apps Will Feature Task-Specific AI Agents by 2026, Up from Less Than 5% in 2025&rdquo; (26 August 2025); Gartner guidance that &ge;15% of day-to-day work decisions will be made autonomously via agentic AI by 2028. Accessed via Gartner newsroom and consistent trade coverage. Predictions, not measured facts. <a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027">gartner.com</a><span class="meta">Grade A&ndash;B &middot; forecaster press releases (predictions)</span></li>
+      <li id="b11">Vendor market models for Enterprise Agile Transformation Services: IMARC Group (2025 size $49.0bn, 16.0% CAGR, $193.7bn by 2034, North America ~32%); The Business Research Company (2025 size $48.75bn, 18.5&ndash;18.6% CAGR, $114.19bn by 2030); plus syndications (GII Research, Business Research Insights, Data Insights Market). Methodologies not publicly disclosed. <a href="https://www.imarcgroup.com/enterprise-agile-transformation-services-market">imarcgroup.com</a> &middot; <a href="https://www.thebusinessresearchcompany.com/report/enterprise-agile-transformation-services-global-market-report">thebusinessresearchcompany.com</a><span class="meta">Grade C &middot; commercial market reports, undisclosed method</span></li>
+      <li id="b12">McKinsey &amp; Company &mdash; software-engineering productivity gains of 20&ndash;45% from AI, and software engineering ranked among top functions for AI value, as relayed by multiple secondary outlets in 2024&ndash;25. Not verified to a McKinsey primary document this cycle. <span class="meta">Grade C &middot; secondary paraphrase, not load-bearing</span></li>
+      <li id="b13">Practitioner and press analysis of the Agile-role contraction and &ldquo;post-Agile&rdquo; shift: Humanizing Work (&ldquo;Making Sense of the ScrumMaster &amp; Agile Coach Layoffs&rdquo;); BirJob (&ldquo;&hellip;Why These Jobs Are Disappearing&rdquo;); Verbat Technologies (&ldquo;Agile After 2025&rdquo;); Agiletto (&ldquo;2025 &mdash; The Year Agile Dies?&rdquo;). Includes a secondary attribution of a PMI 2023 <em>Pulse of the Profession</em> decline, not verified to the PMI primary. <a href="https://www.humanizingwork.com/making-sense-of-the-scrummaster-agile-coach-layoffs/">humanizingwork.com</a><span class="meta">Grade C &middot; practitioner / trade commentary</span></li>
+      <li id="b14">Secondary reporting on consulting-sector AI revenue: Virtasant (&ldquo;Big Five Consulting: Betting Billions on AI&rdquo;) and Management Consulted, attributing to BCG ~25% of 2025 revenue from AI work (~$3.6bn of $14.4bn) and ~25% YoY growth in AI services. Not verified to a BCG primary. <a href="https://www.virtasant.com/ai-today/big-five-consulting-betting-billions-on-ai-partnerships">virtasant.com</a><span class="meta">Grade C &middot; secondary, not verified to primary</span></li>
+      <li id="b15">Agility Consulting International &mdash; public company profile (Crunchbase, LinkedIn, ZoomInfo) and corporate-site references to Lean / Kanban / SAFe / LeSS services, digital-transformation and coaching offerings, and federal contract awards including US Space Force data-services work and a GSA schedule. Used only to characterise the client; contract values as publicly reported, not independently audited. <a href="https://www.crunchbase.com/organization/agility-consulting-international">crunchbase.com</a><span class="meta">Grade B&ndash;C &middot; public profiles; dollar figures unaudited</span></li>
+      <li id="b16">Forrester &mdash; &ldquo;State of Agile Development 2025&rdquo; (&ldquo;95% affirm agile principles still critical&rdquo;), referenced in a single secondary source. Shodh could not locate or verify a primary Forrester document this cycle. <strong>Listed for transparency; excluded from this brief&rsquo;s conclusions</strong> (see &sect;10). <span class="meta">Grade C &middot; unverified &middot; quarantined</span></li>
+    </ol>
+  </section>
+
+  <!-- ============ 12 ABOUT / PITCH ============ -->
+  <section id="s12">
+    <div class="pitch">
+      <p class="eyebrow">Section 12 &middot; About Shodh</p>
+      <h2>Verified research for decisions that carry liability</h2>
+      <p>Shodh produces market and strategy research where every quantitative claim is traceable to a named, dated, graded source &mdash; and where disagreement between sources is shown, not smoothed over. The output is built to be handed to a client, an investor, or a board without a fact-check surprise. This brief is a working sample of that standard.</p>
+      <p>Three programmes we would run for ACI, each scoped as a standalone deliverable that doubles as business-development collateral:</p>
+      <p><strong>A &mdash; Federal &amp; regulated-industry demand map for governed-AI delivery (US), FY26&ndash;FY27.</strong> Budget lines, solicitation-language trends, incumbent positioning on relevant vehicles, and where an operations-and-delivery boutique can prime or sub. Directly actionable for ACI&rsquo;s strongest segment. Output: a 25&ndash;30 page report plus a target-account shortlist.</p>
+      <p><strong>B &mdash; The repositioning tracker.</strong> A quarterly briefing on the &sect;8 indicators and on how 15&ndash;20 mid-size transformation firms are re-tagging their offers for AI &mdash; offer names, pricing signals, reference customers, hiring patterns &mdash; to find the un-crowded position. This document is effectively its first issue.</p>
+      <p><strong>C &mdash; Buyer-language study.</strong> A structured read of 100+ recent enterprise and public-sector solicitations to quantify the shift from &ldquo;Agile&rdquo; to &ldquo;product&rdquo; to &ldquo;AI-enabled delivery,&rdquo; so ACI&rsquo;s BD retargeting is evidence-led rather than guessed.</p>
+      <div class="contact">
+        <span>Shodh Research</span>
+        <span>&middot;</span>
+        <span>saurabhahire11@gmail.com</span>
+        <span>&middot;</span>
+        <span>Next step: a 30-minute call to pick one programme and scope it</span>
+      </div>
+    </div>
+    <p class="foot">&copy; 2026 Shodh. Prepared for Agility Consulting International. Shared draft for discussion; not for redistribution. Figures current as of 31 August 2026; sources and grades listed in &sect;11. Forecast figures are dated to the release used and are subject to revision by their publishers. Scenario and exposure judgements in &sect;7 and &sect;9 are clearly marked and are not survey data. One widely-circulated statistic is quarantined from the conclusions and disclosed in &sect;10.</p>
+  </section>
+
+</div>
+
+<script>
+  (function () {
+    var bar = document.getElementById('progress');
+    function upd() {
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      bar.style.width = (max > 0 ? (h.scrollTop || document.body.scrollTop) / max * 100 : 0) + '%';
+    }
+    document.addEventListener('scroll', upd, { passive: true });
+    window.addEventListener('resize', upd);
+    upd();
+  })();
+</script>
+
+</body>
+
+</html>
